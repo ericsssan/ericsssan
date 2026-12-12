@@ -2,7 +2,7 @@
 
 **Security-Focused Full-Stack Engineer** · Singapore Citizen
 
-10 years remote, delivering for client companies across Europe. I build secure web applications — end-to-end encryption, and cryptography — and, in the open, the systems beneath them: a TypeScript toolchain in Zig, QUIC/HTTP3 stacks, and static analyzers.
+10 years remote, delivering for client companies across Europe. I build secure web applications — end-to-end encryption and cryptography — and, in the open, the systems beneath them: a TypeScript toolchain in Zig, QUIC/HTTP3 stacks, and static analyzers.
 
 📄 **[Full CV](https://ericsssan.github.io)** · 💼 **[LinkedIn](https://www.linkedin.com/in/ericsssan)** · 📫 **ericsssan@gmail.com**
 
