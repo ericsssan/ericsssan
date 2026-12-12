@@ -2,7 +2,7 @@
 
 **Security-Focused Full-Stack Engineer** · Singapore Citizen
 
-10 years remote, delivering for client companies across Europe. I build secure web applications — end-to-end encryption, cryptography, and AI/RAG — and, in the open, the systems beneath them: a TypeScript toolchain in Zig, QUIC/HTTP3 stacks, and static analyzers.
+10 years remote, delivering for client companies across Europe. I build secure web applications — end-to-end encryption, and cryptography — and, in the open, the systems beneath them: a TypeScript toolchain in Zig, QUIC/HTTP3 stacks, and static analyzers.
 
 📄 **[Full CV](https://ericsssan.github.io)** · 💼 **[LinkedIn](https://www.linkedin.com/in/ericsssan)** · 📫 **ericsssan@gmail.com**
 
@@ -27,8 +27,8 @@
 
 ### 🧰 Tech
 
-TypeScript · Python · PHP · Rust · Zig · Go · React / Next.js · Django · Laravel · RAG · PostgreSQL · Kubernetes · GCP / AWS / Azure
+TypeScript · Python · PHP · Rust · Zig · Go · React / Next.js · Django · Laravel · PostgreSQL · Kubernetes · GCP / AWS / Azure
 
 ---
 
-*Professional work — AssetPass (E2EE), Jarvis AI (RAG), and more — on the **[full CV](https://ericsssan.github.io)**.*
+*Professional work — AssetPass (E2EE), Jarvis Asset, and more — on the **[full CV](https://ericsssan.github.io)**.*
