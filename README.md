@@ -10,10 +10,21 @@
 
 ### 🔭 Open-source highlights
 
-- **[ez](https://github.com/ericsssan/ez)** — high-performance JS/TS linter in Zig with a zero-copy ESLint plugin runner (run any ESLint plugin against the Zig AST).
-- **[ez-checker](https://github.com/ericsssan/ez-checker)** — a from-scratch reimplementation of the TypeScript type checker (the core of `tsc`) in Zig.
-- **[zquic](https://github.com/ericsssan/zquic)** — Sans-I/O QUIC library (RFC 9000/9001/9002), TLS 1.3 handshake, 0-RTT, zero dependencies.
-- **[san](https://github.com/ericsssan/san)** — deep static analyzer for `unsafe` Rust; rustc MIR driver, 132 checkers.
+**JS/TS toolchain in Zig**
+- **[es-parser](https://github.com/ericsssan/es-parser)** — fast JavaScript/TypeScript parser.
+- **[ez](https://github.com/ericsssan/ez)** — high-performance JS/TS linter with a zero-copy ESLint plugin runner (run any ESLint plugin against the Zig AST).
+- **[ez-checker](https://github.com/ericsssan/ez-checker)** — a from-scratch reimplementation of the TypeScript type checker (the core of `tsc`).
+- **[ts-conformance](https://github.com/ericsssan/ts-conformance)** — a neutral harness measuring how closely TypeScript type checkers match `tsc`.
+
+**QUIC / HTTP/3**
+- **[zquic](https://github.com/ericsssan/zquic)** — Sans-I/O QUIC library in Zig (RFC 9000/9001/9002), TLS 1.3 handshake, 0-RTT, zero dependencies.
+- **[zhttp3](https://github.com/ericsssan/zhttp3)** — HTTP/3 framing, QPACK header compression and a server layer in Zig.
+- **[quicrouter](https://github.com/ericsssan/quicrouter)** — keyless QUIC connection-ID load balancer in Rust; routes without terminating TLS.
+
+**Static analysis & Zig tooling**
+- **[san](https://github.com/ericsssan/san)** — deep static analyzer for `unsafe` Rust, built as a rustc MIR driver.
+- **[zbc](https://github.com/ericsssan/zbc)** — deep static analyzer for Zig.
+- **[zcov](https://github.com/ericsssan/zcov)** — cross-platform code coverage for Zig; one command, no external dependencies.
 
 ### 🧰 Tech
 
