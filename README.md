@@ -19,7 +19,6 @@
 **QUIC / HTTP/3**
 - **[zquic](https://github.com/ericsssan/zquic)** — Sans-I/O QUIC library in Zig (RFC 9000/9001/9002), TLS 1.3 handshake, 0-RTT, zero dependencies.
 - **[zhttp3](https://github.com/ericsssan/zhttp3)** — HTTP/3 framing, QPACK header compression and a server layer in Zig.
-- **[quicrouter](https://github.com/ericsssan/quicrouter)** — keyless QUIC connection-ID load balancer in Rust; routes without terminating TLS.
 
 **Static analysis & Zig tooling**
 - **[san](https://github.com/ericsssan/san)** — deep static analyzer for `unsafe` Rust, built as a rustc MIR driver.
